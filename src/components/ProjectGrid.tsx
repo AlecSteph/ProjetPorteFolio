@@ -86,7 +86,7 @@ export default function ProjectGrid() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-sm text-lime hover:text-paper"
                   >
-                    Voir en ligne
+                    {project.demoLabel ?? "Voir en ligne"}
                     <ArrowUpRight size={14} />
                   </a>
                 )}

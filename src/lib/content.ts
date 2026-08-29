@@ -198,6 +198,7 @@ export type Project = {
   featured: boolean;
   github?: string;
   demo?: string;
+  demoLabel?: string;
 };
 
 export const projects: Project[] = [
@@ -212,7 +213,8 @@ export const projects: Project[] = [
     tech: ["Mobile", "Application"],
     featured: true,
     github: "https://github.com/AlecSteph/TodoListPro",
-    demo: "https://lnkd.in/dwgsksSS",
+    demo: "https://www.mediafire.com/file/pto9ycqc4iki01w/TodoList-Pro.apk/file",
+    demoLabel: "Télécharger l'application",
   },
   {
     slug: "todolist-app-web",

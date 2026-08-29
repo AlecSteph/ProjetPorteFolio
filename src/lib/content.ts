@@ -215,6 +215,19 @@ export const projects: Project[] = [
     demo: "https://lnkd.in/dwgsksSS",
   },
   {
+    slug: "todolist-app-web",
+    title: "TodoList App Web",
+    category: "web" as ProjectCategory,
+    year: "2025",
+    status: "En ligne",
+    description:
+      "Version web de l’application de gestion de tâches : création, organisation et suivi des to-do lists depuis le navigateur.",
+    tech: ["Web", "Application"],
+    featured: false,
+    github: "https://github.com/AlecSteph/ToDolistAppWeb",
+    demo: "https://to-dolist-app-web.vercel.app",
+  },
+  {
     slug: "gestion-taches-entreprise",
     title: "Application Gestion Tâches Entreprise",
     category: "web" as ProjectCategory,

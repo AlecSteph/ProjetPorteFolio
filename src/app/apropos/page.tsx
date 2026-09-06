@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Download } from "lucide-react";
+import { Download, ExternalLink } from "lucide-react";
 import PageIntro from "@/components/PageIntro";
 import Reveal from "@/components/Reveal";
 import { about, certifications, education, experiences, site } from "@/lib/content";
@@ -124,23 +124,36 @@ export default function AboutPage() {
           </div>
           <div className="mt-12 border-t border-line pt-10">
             <p className="text-xs uppercase tracking-[0.2em] text-muted">Certifications</p>
-            <div className="mt-6 grid gap-4 md:grid-cols-3">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {certifications.map((item, i) => (
                 <Reveal key={item.title} delay={i * 90}>
                 <article className="lift-card border border-line bg-raised p-6">
                   <p className="text-xs uppercase tracking-[0.16em] text-muted">{item.year}</p>
                   <h3 className="mt-3 font-display text-xl font-semibold">{item.title}</h3>
                   <p className="mt-1 text-sm text-lime">{item.place}</p>
-                  {item.file && (
-                    <a
-                      href={item.file}
-                      download
-                      className="mt-5 inline-flex items-center gap-2 text-sm text-paper hover:text-lime"
-                    >
-                      <Download size={14} />
-                      Télécharger le PDF
-                    </a>
-                  )}
+                  <div className="mt-5 flex flex-wrap gap-4">
+                    {item.file && (
+                      <a
+                        href={item.file}
+                        download
+                        className="inline-flex items-center gap-2 text-sm text-paper hover:text-lime"
+                      >
+                        <Download size={14} />
+                        Télécharger le PDF
+                      </a>
+                    )}
+                    {"url" in item && item.url && (
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-sm text-paper hover:text-lime"
+                      >
+                        <ExternalLink size={14} />
+                        Vérifier
+                      </a>
+                    )}
+                  </div>
                 </article>
                 </Reveal>
               ))}

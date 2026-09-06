@@ -99,6 +99,13 @@ export const education = [
 
 export const certifications = [
   {
+    year: "Sept. 2026",
+    title: "Informatique scientifique avec Python",
+    place: "freeCodeCamp",
+    file: "/docs/Certification_FreeCodeCamp_python.pdf",
+    url: "https://www.freecodecamp.org/certification/aleccode/scientific-computing-with-python-v7",
+  },
+  {
     year: "Oct. 2025",
     title: "Intelligence artificielle",
     place: "OpenClassrooms",
@@ -204,13 +211,13 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "todolistpro",
-    title: "TodoListPro",
+    title: "TodoList Pro",
     category: "mobile" as ProjectCategory,
-    year: "2025",
+    year: "2025 – 2026",
     status: "En ligne",
     description:
-      "Application mobile de gestion de tâches : création, organisation et suivi des to-do lists. Disponible en téléchargement APK.",
-    tech: ["Mobile", "Application"],
+      "Application mobile de gestion des tâches et d’organisation de projets, développée sur plusieurs mois. Créez, priorisez et suivez vos to-do lists depuis votre téléphone. Synchronisation en temps réel avec la version web via Firebase — vos données restent à jour sur tous vos appareils.",
+    tech: ["Android", "Firebase", "Mobile"],
     featured: true,
     github: "https://github.com/AlecSteph/TodoListPro",
     demo: "https://www.mediafire.com/file/pto9ycqc4iki01w/TodoList-Pro.apk/file",
@@ -218,14 +225,14 @@ export const projects: Project[] = [
   },
   {
     slug: "todolist-app-web",
-    title: "TodoList App Web",
+    title: "TodoList Pro — Web",
     category: "web" as ProjectCategory,
-    year: "2025",
+    year: "2026",
     status: "En ligne",
     description:
-      "Version web de l’application de gestion de tâches : création, organisation et suivi des to-do lists depuis le navigateur.",
-    tech: ["Web", "Application"],
-    featured: false,
+      "Version web compagnon de TodoList Pro, conçue pour communiquer avec l’application mobile. Gérez vos tâches et projets depuis le navigateur avec la même base Firebase : création, modification et suivi synchronisés instantanément entre web et mobile.",
+    tech: ["Web", "Firebase", "Temps réel"],
+    featured: true,
     github: "https://github.com/AlecSteph/ToDolistAppWeb",
     demo: "https://to-dolist-app-web.vercel.app",
   },

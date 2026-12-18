@@ -15,7 +15,7 @@ export default function AboutPage() {
       <PageIntro
         index="02 — À propos"
         title="Qui je suis"
-        subtitle="Du Cameroun à Paris, via Toulouse — web, produit, et maintenant l’IA."
+        subtitle="Développement web, machine learning et LLM — je recherche un stage."
       />
 
       <section className="mx-auto grid max-w-7xl gap-16 px-5 py-16 md:grid-cols-[1.4fr_0.8fr] md:px-8 md:py-24">

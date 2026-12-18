@@ -43,7 +43,7 @@ export default function Header() {
           href="/contact"
           className="hidden rounded-full border border-line bg-raised px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-paper transition hover:border-lime hover:text-lime md:inline-flex"
         >
-          Alternance
+          Stage
         </Link>
 
         <button

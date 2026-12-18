@@ -13,7 +13,7 @@ export default function ContactPage() {
       <PageIntro
         index="05 — Contact"
         title="Travaillons ensemble"
-        subtitle="Alternance, collaboration ou projet : écrivez-moi, je réponds en 24 à 48 h."
+        subtitle="Stage, collaboration ou projet : écrivez-moi, je réponds en 24 à 48 h."
       />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">

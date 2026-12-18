@@ -12,11 +12,11 @@ export default function SkillsPage() {
       <PageIntro
         index="03 — Compétences"
         title="Ce que je maîtrise"
-        subtitle="Un stack web complet, du navigateur jusqu’au déploiement — et une formation IA en cours à l’ECE."
+        subtitle="Un stack web complet, du navigateur jusqu’au déploiement — plus le machine learning, le data mining et les LLM."
       />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
-        <div className="grid gap-12 md:grid-cols-3">
+        <div className="grid gap-12 md:grid-cols-2 xl:grid-cols-4">
           {skillCategories.map((category, i) => (
             <Reveal key={category.title} delay={i * 120}>
               <article>

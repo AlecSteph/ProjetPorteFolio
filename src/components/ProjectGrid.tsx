@@ -7,6 +7,8 @@ import { projects, type ProjectCategory } from "@/lib/content";
 const filters: { id: "all" | ProjectCategory; label: string }[] = [
   { id: "all", label: "Tous" },
   { id: "web", label: "Web" },
+  { id: "data", label: "Data" },
+  { id: "desktop", label: "Logiciel" },
   { id: "mobile", label: "Mobile" },
   { id: "design", label: "Design" },
 ];

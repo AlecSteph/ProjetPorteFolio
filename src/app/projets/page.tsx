@@ -13,7 +13,7 @@ export default function ProjectsPage() {
       <PageIntro
         index="04 — Projets"
         title="Sélection"
-        subtitle="Projets académiques et professionnels. Les liens et visuels arriveront au fur et à mesure."
+        subtitle="Applications web, data mining et logiciels. Le code est sur GitHub, certaines démos se téléchargent."
       />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
@@ -25,7 +25,7 @@ export default function ProjectsPage() {
           <div>
             <h2 className="font-display text-4xl font-semibold md:text-5xl">Un projet en tête ?</h2>
             <p className="mt-4 max-w-lg text-muted">
-              Je suis ouvert aux collaborations, alternances et défis techniques.
+              Je suis ouvert aux collaborations, aux stages et aux défis techniques.
             </p>
           </div>
           <Link

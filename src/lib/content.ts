@@ -10,9 +10,9 @@ export const site = {
   phoneRaw: "+33635099887",
   whatsapp: "https://wa.me/33635099887",
   cv: "/docs/CV-Stephane-Kamdem.pdf",
-  availability: "Recherche d’alternance · Full Stack",
+  availability: "Recherche de stage · 6 mois dès avril 2027",
   tagline:
-    "Étudiant ingénieur à l’ECE, je construis des applications web modernes — et je me forme à l’IA.",
+    "Étudiant ingénieur à l’ECE, je construis des applications web et je travaille le machine learning, le data mining et les LLM.",
   description:
     "Portfolio de Stéphane Kamdem, développeur full stack à Paris, étudiant à l’ECE en développement web et intelligence artificielle.",
 };
@@ -39,14 +39,14 @@ export const services = [
   {
     index: "03",
     title: "Web & IA",
-    text: "Formation ingénieur à l’ECE, orientée développement web et intelligence artificielle.",
+    text: "Machine learning, data mining et LLM, en plus du développement web.",
   },
 ];
 
 export const about = {
   intro:
-    "Passionné et déterminé, je suis étudiant ingénieur à l’ECE à Paris, en développement web et intelligence artificielle. Je recherche une alternance en développement full stack pour mettre en pratique mes connaissances, découvrir de nouvelles technologies et contribuer à des projets ambitieux.",
-  body: "Mon parcours m’a mené du Cameroun à Toulouse, puis à Paris. J’ai travaillé sur des projets web sécurisés, du e-commerce et des applications de gestion — en équipe, avec Git, Docker et un vrai souci du produit.",
+    "Passionné et déterminé, je suis étudiant ingénieur à l’ECE à Paris, en développement web et intelligence artificielle. Je recherche un stage de 6 mois à partir d’avril 2027, pour mettre en pratique le développement, le machine learning et les LLM sur des projets concrets.",
+  body: "J’ai travaillé sur des projets web sécurisés, du e-commerce et des applications de gestion — en équipe, avec Git, Docker et un vrai souci du produit. Je maîtrise aussi le machine learning et le data mining : préparation des données, exploration, classification et évaluation de modèles. Mes certifications couvrent également les LLM et l’IA générative.",
 };
 
 export const experiences = [
@@ -98,6 +98,24 @@ export const education = [
 ];
 
 export const certifications = [
+  {
+    year: "Déc. 2026",
+    title: "AI & GenAI — Niveau 2",
+    place: "Liora",
+    file: "/docs/Certification_Liora_AI_GenAI.pdf",
+  },
+  {
+    year: "Déc. 2026",
+    title: "Data Analyst — Niveau 3",
+    place: "Liora",
+    file: "/docs/Certification_Liora_Data_analyst.pdf",
+  },
+  {
+    year: "Déc. 2026",
+    title: "AI Foundations Associate",
+    place: "Oracle Cloud Infrastructure",
+    file: "/docs/Certification_Oracle_AI_Foundations.pdf",
+  },
   {
     year: "Sept. 2026",
     title: "Informatique scientifique avec Python",
@@ -155,6 +173,15 @@ export const skillCategories = [
       { name: "Visual Basic", level: 70 },
     ],
   },
+  {
+    title: "Data & IA",
+    items: [
+      { name: "Machine Learning", level: 80 },
+      { name: "Data mining", level: 80 },
+      { name: "LLM & IA générative", level: 75 },
+      { name: "Pandas & Scikit-learn", level: 80 },
+    ],
+  },
 ];
 
 export const softSkills = [
@@ -190,9 +217,13 @@ export const techMarquee = [
   "Docker",
   "Git",
   "C++",
+  "Machine Learning",
+  "Data mining",
+  "LLM",
+  "Scikit-learn",
 ];
 
-export type ProjectCategory = "web" | "mobile" | "design";
+export type ProjectCategory = "web" | "mobile" | "data" | "desktop" | "design";
 
 export type Project = {
   slug: string;
@@ -209,6 +240,32 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "financial-fraud-detection",
+    title: "Financial Fraud Intelligence",
+    category: "data" as ProjectCategory,
+    year: "2026 – 2027",
+    status: "Terminé",
+    description:
+      "Détection de transactions bancaires frauduleuses par data mining et machine learning. Analyse exploratoire, préparation des données, comparaison de modèles supervisés et évaluation sur un jeu très déséquilibré, notamment via le PR-AUC.",
+    tech: ["Python", "Scikit-learn", "Pandas", "Data mining"],
+    featured: true,
+    github: "https://github.com/SERGE-DUVAL/Financial_Fraud_detection",
+  },
+  {
+    slug: "kampusbank",
+    title: "KampusBank",
+    category: "desktop" as ProjectCategory,
+    year: "2026",
+    status: "Disponible",
+    description:
+      "Application de bureau de gestion bancaire : espace client pour les comptes, dépôts, retraits, virements et l’historique, et espace administrateur pour superviser le système. Mots de passe hachés, contrôle d’accès par rôle, persistance JSON et MySQL.",
+    tech: ["Python", "Tkinter", "MySQL", "bcrypt"],
+    featured: true,
+    github: "https://github.com/AlecSteph/KampusBank",
+    demo: "https://www.mediafire.com/file/ird445mxvy32asm/KampusBank-Setup.exe/file",
+    demoLabel: "Télécharger l'application",
+  },
   {
     slug: "todolistpro",
     title: "TodoList Pro",
